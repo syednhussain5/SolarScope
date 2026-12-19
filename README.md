@@ -1,4 +1,5 @@
-# Mining Space Weather: Solar Wind and Geomagnetic Storms
+# SolarScope
+### Mining 60 Years of Space Weather, from Archive to Live Feed
 
 A data mining package that combines **published big data** with a **real-time stream** from the same domain.
 
@@ -16,7 +17,7 @@ motif-set mining of storm archetypes, and MASS-based analog forecasting of the l
 | `SpaceWeather_DataMining.ipynb` | The full project, **already executed with real data** (outputs included) |
 | `SpaceWeather_DataMining.html` | The same notebook as a static report (opens in any browser, good for submission) |
 | `figures/` | 14 figures (V1–V13) as PNG |
-| `data/raw/omni2/` | 64 yearly OMNI2 files from NASA (cache) |
+| `data/raw/omni2/` | 64 yearly OMNI2 files from NASA, downloaded automatically on the first run (not stored in the repo) |
 | `data/raw/swpc/` | Latest NOAA real-time snapshot (updated on every live run) |
 | `requirements.txt` | Python packages |
 
