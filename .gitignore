@@ -1,0 +1,12 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Generated on every run (rebuilt by the notebook)
+data/parquet/
+data/*.duckdb
+data/*.duckdb.wal
+
+# NASA archive (184 MB) - the notebook downloads it automatically
+data/raw/omni2/
